@@ -1,0 +1,42 @@
+---
+title: "The Timing of Academic Specialization: Impacts on Student Outcomes"
+author: "Alexei Karas, Tina Rozsos"
+format:
+  html:
+    theme: flatly
+    page-layout: full
+toc: true
+bibliography: references.bib
+csl: apa.csl
+nocite:  |
+  @angrist_identification_1995, @han_early_2025, @malamud_breadth_2010, @light_college_2019, @seah_breadth_2020
+---
+
+# References
+
+::: {#refs}
+:::
+
+<!-- # Abstract
+
+Giving students an opportunity to explore different fields before committing to a discipline in college is likely to improve match quality between students and their chosen fields of study.
+However, students who specialize earlier can pursue a more coherent and focused curriculum, better aligning their academic record with future educational or occupational aspirations.
+This paper presents the first causal evidence on the effects of this trade-off in the timing of specialization in a setting where students have almost completely free course choice.
+We use an instrumental variable approach, exploiting course prerequisite structures and timetable variation, to evaluate impacts on curriculum composition, college performance, post-graduate degrees, and labor market outcomes.
+We find that students who specialize early have a more focused curriculum and a higher likelihood of pursuing relevant post-college degrees, but they do not outperform late-specialized peers either during or after college. -->
+
+# Additional results
+
+## Dynamic course-taking patterns (descriptive)
+
+![Evolution of student outcomes during college per semester of specialization](img/dyn_course.png){width=100%}
+
+## Actual and possible semester of specialization (IV first stage)
+
+::: {.center}
+![Correlation of possible and actual timing of specialization](img/fs_trank2.png){width=80%}
+:::
+
+*Note:* Bubble sizes correspond to the number of students. Numbers in **bold** show row/column sums including outliers.
+
+
